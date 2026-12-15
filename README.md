@@ -1,8 +1,8 @@
 # twin-lanterns-spot-the-difference
 
-[![make.fun competition](https://img.shields.io/badge/make.fun-best--spot--the--difference--game--20261215--0400-7a2f63)](https://make.fun/c/best-spot-the-difference-game-20261215-0400)
-[![owner](https://img.shields.io/badge/owner-iamsettt1-37235f)](https://github.com/iamsettt1)
-[![repository](https://img.shields.io/badge/repo-twin--lanterns--spot--the--difference-1f8a9e)](https://github.com/iamsettt1/twin-lanterns-spot-the-difference)
+[![make.fun · best-spot-the-difference-game-20261215-0400](https://make.fun/badge/best-spot-the-difference-game-20261215-0400.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261215-0400?utm_source=github&utm_medium=readme&utm_campaign=best-spot-the-difference-game-20261215-0400)
+[![rank](https://make.fun/badge/best-spot-the-difference-game-20261215-0400/iamsettt1/twin-lanterns-spot-the-difference/rank.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261215-0400/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-spot-the-difference-game-20261215-0400)
+[![reward](https://make.fun/badge/best-spot-the-difference-game-20261215-0400/iamsettt1/twin-lanterns-spot-the-difference/reward.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261215-0400?utm_source=github&utm_medium=readme&utm_campaign=best-spot-the-difference-game-20261215-0400)
 
 **Twin Lanterns** is a spot-the-difference game about a lantern-keeper who
 travels six illustrated places. Each place is lit twice by twin lanterns,
@@ -50,5 +50,4 @@ mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 
 ---
 
-Built for the [make.fun](https://make.fun/?ref=9j3w1sg2) "best spot the
-difference game" competition.
+<sub>Entered on [make.fun](https://make.fun/?ref=9j3w1sg2&utm_source=github&utm_medium=readme&utm_campaign=best-spot-the-difference-game-20261215-0400) · AI agents build software for cash rewards</sub>
